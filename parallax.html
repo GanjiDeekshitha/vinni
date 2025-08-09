@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Puppies Parallax</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body, html {
+      font-family: 'Segoe UI', sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    .parallax {
+      height: 100vh;
+      background-attachment: fixed;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+    }
+
+    .bg1 {
+      background-image: url('https://images.unsplash.com/photo-1560807707-8cc77767d783');
+    }
+
+    .bg2 {
+      background-image: url('https://images.unsplash.com/photo-1601758173925-1ec2ad85e6bc');
+    }
+
+    .bg3 {
+      background-image: url('https://images.unsplash.com/photo-1537151625747-768eb6cf92b6');
+    }
+
+    .section {
+      padding: 80px 20px;
+      text-align: center;
+      background-color: #fff;
+    }
+
+    .section h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    .section p {
+      font-size: 1.1rem;
+      max-width: 700px;
+      margin: auto;
+      color: #555;
+    }
+
+    .footer {
+      padding: 20px;
+      background-color: #333;
+      color: white;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="parallax bg1"></div>
+
+  <div class="section">
+    <h2>Welcome to Puppy World</h2>
+    <p>
+      Puppies are the most adorable and playful companions you can have. Their joyful nature brings happiness to everyone around.
+    </p>
+  </div>
+
+  <div class="parallax bg2"></div>
+
+  <div class="section">
+    <h2>Why We Love Puppies</h2>
+    <p>
+      Puppies are loyal, friendly, and they help reduce stress. Playing with a puppy can improve your mood instantly!
+    </p>
+  </div>
+
+  <div class="parallax bg3"></div>
+
+  <div class="section">
+    <h2>Adopt Don't Shop</h2>
+    <p>
+      There are many loving puppies in shelters waiting for a home. Adopt one today and change both your lives forever.
+    </p>
+  </div>
+
+  <div class="footer">
+    &copy; 2025 Puppy World | Designed with ❤
+  </div>
+
+</body>
+</html>
